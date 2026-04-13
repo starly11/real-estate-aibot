@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: prestige-realty-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URLS
+        value: https://your-frontend-domain.com
+      - key: MONGODB_URI
+        fromDatabase:
+          name: prestige-realty-db
+          property: connectionString

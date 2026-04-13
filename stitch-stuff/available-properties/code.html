@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Available Properties | Prestige Realty</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#aec6ff",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#7c9ee6",
+                        "surface-container-low": "#f5f3f3",
+                        "surface-variant": "#e4e2e2",
+                        "on-surface-variant": "#434750",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "secondary": "#5e5e5e",
+                        "primary": "#001f4c",
+                        "on-background": "#1b1c1c",
+                        "surface": "#fbf9f9",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#fbf9f9",
+                        "outline-variant": "#c4c6d2",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#1d4587",
+                        "tertiary": "#202121",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-tertiary-container": "#9f9e9e",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#395da0",
+                        "secondary-container": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "inverse-on-surface": "#f2f0f0",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "tertiary-fixed": "#e4e2e2",
+                        "tertiary-container": "#353636",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#303031",
+                        "surface-container-high": "#e9e8e7",
+                        "on-primary-fixed": "#001a42",
+                        "surface-dim": "#dbdad9",
+                        "outline": "#747782",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1b1c1c",
+                        "primary-fixed": "#d8e2ff",
+                        "on-secondary-container": "#646464",
+                        "on-secondary-fixed-variant": "#474747",
+                        "error": "#ba1a1a",
+                        "background": "#fbf9f9",
+                        "surface-container-highest": "#e4e2e2",
+                        "primary-container": "#003375",
+                        "surface-container": "#efeded",
+                        "inverse-primary": "#aec6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-blue-950 dark:text-white">Prestige Realty</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-inter tracking-tight uppercase text-xs font-bold text-blue-900 border-b-2 border-blue-900 dark:text-blue-200 dark:border-blue-200 pb-1" href="#">Listings</a>
+<a class="font-inter tracking-tight uppercase text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-300" href="#">Curated Collections</a>
+<a class="font-inter tracking-tight uppercase text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-300" href="#">Architects</a>
+<a class="font-inter tracking-tight uppercase text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-300" href="#">Insights</a>
+</div>
+<button class="bg-primary text-white px-6 py-2 text-xs font-bold uppercase tracking-widest hover:scale-95 transition-transform">
+                Talk to Our AI Agent
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 max-w-screen-2xl mx-auto px-12">
+<!-- Header Section -->
+<header class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div class="space-y-2">
+<h1 class="text-5xl font-extrabold tracking-tighter text-primary">Available Properties</h1>
+<p class="text-on-surface-variant font-medium">Showing 24 properties in Dallas, TX</p>
+</div>
+<div class="mt-8 md:mt-0 flex items-center gap-4">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Sort by</span>
+<div class="relative group">
+<button class="flex items-center gap-2 border-b-2 border-primary py-1 px-2 font-bold text-primary">
+                        Newest <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Filter Bar -->
+<section class="bg-surface-container-low p-6 mb-16 flex flex-wrap items-center gap-6">
+<div class="flex flex-wrap flex-1 gap-4">
+<div class="relative min-w-[160px]">
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 text-sm font-medium">
+<option>Property Type</option>
+<option>Estate</option>
+<option>Modern Villa</option>
+<option>Penthouse</option>
+</select>
+</div>
+<div class="relative min-w-[160px]">
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 text-sm font-medium">
+<option>Price Range</option>
+<option>$1M - $5M</option>
+<option>$5M - $10M</option>
+<option>$10M+</option>
+</select>
+</div>
+<div class="relative min-w-[120px]">
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 text-sm font-medium">
+<option>Bedrooms</option>
+<option>2+</option>
+<option>4+</option>
+<option>6+</option>
+</select>
+</div>
+<div class="relative min-w-[120px]">
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 text-sm font-medium">
+<option>Bathrooms</option>
+<option>2+</option>
+<option>4+</option>
+<option>6+</option>
+</select>
+</div>
+<div class="relative min-w-[160px]">
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 text-sm font-medium">
+<option>Status</option>
+<option>For Sale</option>
+<option>Under Contract</option>
+<option>Just Sold</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-xs font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Clear All</a>
+<button class="bg-primary text-white px-8 py-3 text-xs font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">
+                    Apply Filters
+                </button>
+</div>
+</section>
+<!-- Property Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern ultra-luxury white architectural mansion with infinity pool at dusk with glowing internal lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCv40U53JFRKuKUVyc2WxKEcxBa0LFYAk4trLsdJiPq6sT-fcHpbWoeZYONvPhq0xy4O6Cs3atqhucnlq6yyvgay-HEwfyCA936eCl_3ZtYxDyOkF8GPWkZlWoJ4lq1h_ISvZDJJBHg3JTJ1vLI-6hGkX8iKytykytXeI37cl_I51o6YcHcgXxlb-IC4BtV260nm4scE0exduomBhJzur2jgP6peSp1yOw2pKokjqhCpZIAX5cPzgIDCg5AjOwz6Y39XKYOtwSEas"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-green-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">New Listing</span>
+</div>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$4,250,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">942 Bel Air Road</h3>
+<p class="text-sm text-on-surface-variant mb-6">Preston Hollow, Dallas, TX 75225</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 5
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 6.5
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 8,400 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Contemporary dark cedar and glass luxury home in a forest setting with warm evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe6p4FBYHPgC1tZ8qFCxjnW_L9I2yWkfG-32UGLff_z75QLe_MEjYFzSgyaSRkEncBCHF8t4O6var8VO9ClP43UtGw1bHQPCOE_efE0pgTe7YTErEo3MdNoLUbUd_q1icZwdyq0dZQxwQWVcJTmummE0iFv2VuBFS1RAcjkrI4fA7kStklwyL57rZM0pwXT3bSy4dNgeYVX3FiN_LX4zNqE9mb0hR_9or4ktZv2k2g8pMoA8l7wpbWWZPalwamF_dXtrM12aV4iQo"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-orange-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">Price Reduced</span>
+</div>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$2,890,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">1280 North Alpine Drive</h3>
+<p class="text-sm text-on-surface-variant mb-6">Lakewood, Dallas, TX 75214</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 4
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 4
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 4,200 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Expansive Mediterranean revival mansion with manicured lawns and clay tile roof under blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQahOyz61SqSwIsYDZW2BcfVTbsEN5Fcd743w8ko71bBfOw9a9UAa93dDt5mdS-yw6XDYevahfrBVsyuLFPqyanzHzV0rrZTAcAnYLdfCG6RNl0AkkPmpJFLc-FCBEVcOnd9-VeqZWqfVwZQ5vEGzSmW6jXeRoZLT-3Ybhtc1Ry2u9mqkXbryLWliKyMUJ_4p1pLTUEULYn9CDBUR8vGv-0bP8aU8jTG9XD06IeP8ntwJSSDeSP6ihFNprXbUzLRf7hY1ex5PatNk"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-[#D4AF37] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">Featured</span>
+</div>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$8,500,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">2770 Shadow Creek</h3>
+<p class="text-sm text-on-surface-variant mb-6">University Park, Dallas, TX 75205</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 7
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 9
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 12,500 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Interior view of a minimalist modern living room with floor-to-ceiling windows and high ceilings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2QfPGH_IXtVMkXZZu8V6N5qSoiGHfqWyZ93xnbpSbDrQInyOAqVlA1tM0yNTlPdNLKaJHd76KnPaC8WwA4zaKhhhtoSy2b-od_ARs0dEUTNf0SDrUSvLDpBjQNU9sMxY7R7x9pAXg0ZPCg9vzNU8K2XAwAwiV4hQrWJrSs-6vr9sqqlHg-qy8hwPTcihq7aXcg1MLqsuyqA71CagTSVvw-BcprWAXHwZ0RFBIU4ZYZwBlgi3BMSwxZTLUwrYEVJYE1ik_fAlJOIE"/>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$1,750,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">The Loft at SkyTower</h3>
+<p class="text-sm text-on-surface-variant mb-6">Downtown, Dallas, TX 75201</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 2
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 2.5
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 2,800 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-end modern glass house overlooking a lake at sunset with purple and pink reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPRxPsKXEJTc3v_vQaBlEx9C0bIE-T76ocKDJ8GnUX5PhkqGHCncSz6cxT6QoMrFFWU5v-VHT1nxNf4fpwt4axdTHXB6bkGNC77zCgnJaSdhef8hHNrPqtgPRfCZW71JyEi4Fj6UGcywMDLEqfIE4Vw7Qo-gS6KMeNC8VUKLy4YpUupBfq11JLIy7zhN0Kicv-eejhr2OKCZBDwr1cmfmnkcz3dMgSiEAY50yI3fpgSYsMCz2_OPimgGB0opXN4XYTojWiE_jj1lw"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-green-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">New Listing</span>
+</div>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$5,950,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">882 Lakeview Shore</h3>
+<p class="text-sm text-on-surface-variant mb-6">Lake Highlands, Dallas, TX 75218</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 6
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 7
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 9,200 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="group bg-surface-container-lowest transition-all hover:-translate-y-2">
+<div class="relative aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxury kitchen with dark marble islands and gold accents with professional grade appliances" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCXuDy6E-Q9eLFTdzr_B29uoGVJxA1ug9N7-xkJZOZYbSG-WYceNNOwhSZvBhlopPpYkyjckXlr2bzPdy0cKXmMsmw0LZtCmYuIcmW0dAO1LCgaC8eQWQlsH7MiOLk8Tf4XNWzWRiXRb43dsREiHLfA-CnRlpDMYEyILOyRWgjY5YMIxwmrWNLsrX6K7bqtV7I_g6wPPVzbdOLdkFgIszF56IyaxEaFN9b9SGzL8iccHGZnsM4vraoqp42JPKxwe7Aq0IRa_Qxhxs"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-[#D4AF37] text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">Featured</span>
+</div>
+<button class="absolute top-4 right-4 bg-white/20 backdrop-blur-md p-2 text-white hover:bg-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="favorite">favorite</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-lg font-bold px-4 py-1">$3,150,000</span>
+</div>
+</div>
+<div class="p-8 border-x border-b border-transparent group-hover:border-surface-container">
+<h3 class="text-xl font-bold text-primary mb-1">45 Heritage Court</h3>
+<p class="text-sm text-on-surface-variant mb-6">Oak Cliff, Dallas, TX 75208</p>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant text-sm font-medium">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bed</span> 4
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">bathtub</span> 4.5
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-base">square_foot</span> 5,100 sqft
+                        </div>
+</div>
+<div class="w-full h-px bg-outline-variant/30 mb-8"></div>
+<div class="flex gap-4">
+<button class="w-1/2 border border-primary text-primary py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">View Details</button>
+<button class="w-1/2 bg-primary text-white py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-primary-container transition-colors">Ask AI Agent</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<nav class="mt-20 flex flex-col md:flex-row justify-between items-center gap-8">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Showing 1-6 of 48 properties</span>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center bg-primary text-white font-bold text-sm">1</button>
+<button class="w-10 h-10 flex items-center justify-center text-primary font-bold text-sm hover:bg-surface-container transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center text-primary font-bold text-sm hover:bg-surface-container transition-colors">3</button>
+<span class="px-2 text-on-surface-variant">...</span>
+<button class="w-10 h-10 flex items-center justify-center text-primary font-bold text-sm hover:bg-surface-container transition-colors">8</button>
+<button class="w-10 h-10 flex items-center justify-center text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</nav>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950 dark:bg-black w-full py-20 px-12 border-t-0">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 w-full text-left max-w-screen-2xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-bold text-white mb-6">Prestige Realty</div>
+<p class="font-inter text-sm leading-relaxed text-slate-400">
+                    A legacy of excellence in luxury real estate, connecting visionary architects with discerning collectors.
+                </p>
+</div>
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="font-inter text-sm text-slate-400 hover:text-white transition-opacity duration-200" href="#">Legal</a></li>
+<li><a class="font-inter text-sm text-slate-400 hover:text-white transition-opacity duration-200" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Assistance</h4>
+<ul class="space-y-4">
+<li><a class="font-inter text-sm text-slate-400 hover:text-white transition-opacity duration-200" href="#">Accessibility</a></li>
+<li><a class="font-inter text-sm text-slate-400 hover:text-white transition-opacity duration-200" href="#">Cookie Settings</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white text-xs font-bold uppercase tracking-widest mb-6">Newsletter</h4>
+<div class="relative">
+<input class="w-full bg-slate-900 border-none py-3 px-4 text-sm text-white focus:ring-1 focus:ring-white" placeholder="Email Address" type="email"/>
+<button class="mt-4 w-full bg-white text-slate-950 py-3 text-xs font-bold uppercase tracking-widest">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-slate-900 flex justify-between items-center max-w-screen-2xl mx-auto">
+<p class="font-inter text-sm leading-relaxed text-slate-400">© 2024 Prestige Realty. All rights reserved. Curated for Excellence.</p>
+</div>
+</footer>
+<!-- BottomNavBar (AI FAB) -->
+<div class="fixed bottom-8 right-8 z-50 flex items-center justify-center">
+<button class="bg-blue-950 text-white p-4 rounded-full animate-pulse ring-4 ring-blue-900/20 shadow-[0px_0px_24px_rgba(0,31,76,0.15)] hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="smart_toy">smart_toy</span>
+</button>
+</div>
+</body></html>

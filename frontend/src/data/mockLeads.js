@@ -1,0 +1,78 @@
+export const mockLeads = [
+  {
+    id: 'lead-1',
+    name: 'John Smith',
+    phone: '+1 214-555-0191',
+    email: 'john@example.com',
+    lookingFor: '3BR house to buy',
+    budget: '$400-500K',
+    date: '2026-04-11T14:34:00',
+    status: 'new',
+    conversation: [
+      { role: 'bot', text: "Hi! Are you looking to buy, rent, or just exploring?", time: '14:30' },
+      { role: 'user', text: 'Buy', time: '14:31' },
+      { role: 'bot', text: "Great! What's your budget range?", time: '14:31' },
+      { role: 'user', text: 'Around $450,000', time: '14:32' },
+      { role: 'bot', text: 'Perfect. How many bedrooms do you need?', time: '14:32' },
+      { role: 'user', text: '3 bedrooms, preferably with a garage', time: '14:33' },
+      { role: 'bot', text: 'Got it! Can I get your name and phone so our agent can reach you?', time: '14:33' },
+      { role: 'user', text: 'John Smith, 214-555-0191', time: '14:34' },
+      { role: 'bot', text: 'Thank you John! Our agent will call you within 2 hours.', time: '14:34' },
+    ],
+  },
+  {
+    id: 'lead-2',
+    name: 'Sarah Connor',
+    phone: '+1 972-555-0143',
+    email: 'sarah@example.com',
+    lookingFor: '2BR apartment to rent',
+    budget: '$2,000/mo',
+    date: '2026-04-11T11:20:00',
+    status: 'contacted',
+    conversation: [
+      { role: 'bot', text: 'Thanks for reaching out. Which neighborhoods are on your shortlist?', time: '11:12' },
+      { role: 'user', text: 'Uptown or Knox-Henderson.', time: '11:15' },
+    ],
+  },
+  {
+    id: 'lead-3',
+    name: 'Marcus Lee',
+    phone: '+1 469-555-0187',
+    email: 'marcus@example.com',
+    lookingFor: 'Investment property',
+    budget: '$700K+',
+    date: '2026-04-10T18:45:00',
+    status: 'contacted',
+    conversation: [
+      { role: 'user', text: 'Need cap-rate focused options in East Dallas.', time: '18:40' },
+    ],
+  },
+  {
+    id: 'lead-4',
+    name: 'Emily Watson',
+    phone: '+1 214-555-0122',
+    email: 'emily@example.com',
+    lookingFor: '4BR family home',
+    budget: '$550-700K',
+    date: '2026-04-10T15:10:00',
+    status: 'closed',
+    conversation: [
+      { role: 'bot', text: 'Emily closed on a property today.', time: '15:10' },
+    ],
+  },
+  {
+    id: 'lead-5',
+    name: 'David Kim',
+    phone: '+1 972-555-0166',
+    email: 'david@example.com',
+    lookingFor: 'Condo downtown',
+    budget: '$300-400K',
+    date: '2026-04-09T09:55:00',
+    status: 'not_interested',
+    conversation: [
+      { role: 'user', text: 'Timeline moved to next year.', time: '09:55' },
+    ],
+  },
+];
+
+export default mockLeads;
